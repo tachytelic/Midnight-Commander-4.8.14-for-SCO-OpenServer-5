@@ -265,3 +265,14 @@ was exercised there: `custom -i -z` installed and created the export symlinks,
 `custom -v strict` reported 0 discrepancies, all four commands ran through
 `/usr/local/bin`, and `custom -r` removed every file and symlink, leaving no
 `/opt/K/Tachytelic/MC`.
+
+## See also
+
+- [curl 7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5),
+  the prerequisite for the downloads above, and
+  [tar 1.34 for SCO](https://github.com/tachytelic/Tar-1.34-for-SCO-OpenServer-5)
+  to unpack them.
+- [OpenSSH 10.5p1 for SCO](https://github.com/tachytelic/OpenSSH-10.5p1-for-SCO-OpenServer-5),
+  which is what mc's `fish` and `sftp` filesystems talk to.
+- [More SCO OpenServer 5 binaries](https://tachytelic.net/2017/07/sco-openserver-5-binaries/),
+  the hub for all of these.
