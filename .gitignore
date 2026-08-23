@@ -1,0 +1,14 @@
+work/
+install/
+stage/
+slang-root/
+pkgconfig/
+mc-4.8.14/
+slang-2.3.3/
+mc-4.8.14.tar.bz2
+slang-2.3.3.tar.bz2
+prebuilt/*.tar.gz
+
+*.swp
+*~
+.DS_Store

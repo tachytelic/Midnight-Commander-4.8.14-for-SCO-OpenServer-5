@@ -1,0 +1,24 @@
+The packaging in this repository (build.sh, patches, documentation) is
+released under the same terms as upstream GNU Midnight Commander: the GNU
+General Public License, version 3 or later.
+
+GNU Midnight Commander is Copyright (C) 1994-2015 the Free Software
+Foundation, Inc. and its contributors. The full licence text is in COPYING
+in the upstream tarball.
+
+Upstream: https://midnight-commander.org/
+
+The prebuilt binary in prebuilt/, and the VOLs distribution in vols/,
+statically link two further libraries:
+
+  S-Lang 2.3.3   Copyright (C) John E. Davis, GPL version 2 or later.
+                 https://www.jedsoft.org/slang/
+
+  glib 2.18.3    Copyright (C) the GLib team, LGPL version 2 or later.
+                 This is skglib, the Pth-based build shipped in SCO's own
+                 VMware Tools source drop of 2010.
+
+Both are compatible with the GPL version 3 that covers mc. Because glib is
+statically linked, the LGPL's relinking requirement is met by build.sh, which
+reproduces the binary from unmodified upstream sources plus the patch in
+patches/.
