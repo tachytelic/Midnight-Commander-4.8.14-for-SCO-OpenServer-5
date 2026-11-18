@@ -274,5 +274,5 @@ was exercised there: `custom -i -z` installed and created the export symlinks,
   to unpack them.
 - [OpenSSH 10.5p1 for SCO](https://github.com/tachytelic/OpenSSH-10.5p1-for-SCO-OpenServer-5),
   which is what mc's `fish` and `sftp` filesystems talk to.
-- [More SCO OpenServer 5 binaries](https://tachytelic.net/2017/07/sco-openserver-5-binaries/),
+- [More SCO OpenServer 5 binaries](https://scoexpert.com/guides/sco-openserver-5-binaries/),
   the hub for all of these.
