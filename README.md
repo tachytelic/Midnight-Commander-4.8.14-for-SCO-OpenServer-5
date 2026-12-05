@@ -82,19 +82,14 @@ a Tk frontend and the OS/2, NT and DOS ports. All gone by 4.6.
 
 ```sh
 # On the SCO box, as root:
-curl -LO https://github.com/tachytelic/Midnight-Commander-4.8.14-for-SCO-OpenServer-5/releases/download/v1.0.0/mc-4.8.14-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/tachytelic/Midnight-Commander-4.8.14-for-SCO-OpenServer-5/releases/download/v1.0.0/mc-4.8.14-sco.tar.gz
 gtar xzf mc-4.8.14-sco.tar.gz
 mv install /usr/local/mc-4.8.14
 ```
 
-OpenServer's own curl 7.15.0 comes first on the stock `PATH`, and its OpenSSL
-0.9.7g predates TLS 1.2, so GitHub answers it with `tlsv1 alert protocol
-version` whether or not you pass `-k`. Call the ported curl by its full path
-instead:
-
-```sh
-/usr/local/bin/curl -LO https://github.com/tachytelic/Midnight-Commander-4.8.14-for-SCO-OpenServer-5/releases/download/v1.0.0/mc-4.8.14-sco.tar.gz
-```
+The full path to `curl` matters. OpenServer's own curl 7.15.0 comes first on
+the stock `PATH`, and its OpenSSL 0.9.7g predates TLS 1.2, so GitHub answers
+it with `tlsv1 alert protocol version` whether or not you pass `-k`.
 
 The binaries have `/usr/local/mc-4.8.14` compiled into them, because that is
 where they look for skins, syntax files, help and the extfs scripts. Install
@@ -138,7 +133,7 @@ Manager rather than by unpacking a tarball.
 mkdir -p /tmp/vols/TAPE
 cd /tmp/vols/TAPE
 BASE=https://github.com/tachytelic/Midnight-Commander-4.8.14-for-SCO-OpenServer-5/releases/download/v1.0.0
-for v in 000 001 002; do curl -LO $BASE/VOL.000.$v; done
+for v in 000 001 002; do /usr/local/bin/curl -LO $BASE/VOL.000.$v; done
 
 /etc/custom -i -z /tmp/vols/TAPE -p Tachytelic:MC
 ```
